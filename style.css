@@ -13,6 +13,6 @@
 }
 
 .country-line > span:last-child::after {
-  content: "Kingdom of Aragon";
+  content: "The Internet";
   font-size: var(--font-size-normal);
 }
