@@ -8,3 +8,11 @@
   height: 32px;
   line-height: 32px;
 }
+.country-line > span:last-child {
+  font-size: 0;
+}
+
+.country-line > span:last-child::after {
+  content: "Kingdom of Aragon";
+  font-size: var(--font-size-normal);
+}
