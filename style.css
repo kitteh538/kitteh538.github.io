@@ -1,8 +1,10 @@
 .MainSection {
   background-color: ##000329;
 }
-path.rating.line {
-  fill: none;
-  stroke: blue;
-  stroke-width: 2px;
+.f32 .flag._United_Nations {
+  background: url("https://raw.githubusercontent.com/kitteh538/kitteh538.github.io/blob/main/cat.jpg")
+    center / contain no-repeat;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
 }
