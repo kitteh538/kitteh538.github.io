@@ -16,3 +16,7 @@
   content: "The Internet";
   font-size: var(--font-size-normal);
 }
+
+.Announcements {
+  background-color: #000329;
+}
